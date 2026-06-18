@@ -155,6 +155,6 @@ Lihat [API_DOCUMENTATION.md](./API_DOCUMENTATION.md) untuk dokumentasi API yang 
 - Endpoint POST/PUT/PATCH mengembalikan status 422 jika validasi gagal.
 - Endpoint GET/PATCH/PUT/DELETE mengembalikan status 404 jika ID tidak ditemukan.
 
-## License
+## Licenses
 
 [MIT License](https://opensource.org/licenses/MIT)
